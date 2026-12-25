@@ -1,0 +1,23 @@
+{
+  "name": "remotearc",
+  "displayName": "RemoteArc",
+  "version": "1.0.0",
+  "description": "Let your agent work on your own computers: files, terminal, browser and screen, on the Mac, Windows and Linux machines you choose.",
+  "author": {
+    "name": "RemoteArc",
+    "email": "support@remotearc.app"
+  },
+  "homepage": "https://remotearc.app/connect-ai",
+  "repository": "https://github.com/Remote-Arc/remotearc-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "remote-computer",
+    "terminal",
+    "files",
+    "browser",
+    "desktop",
+    "mcp"
+  ],
+  "mcpServers": "./mcp_config.json"
+}
