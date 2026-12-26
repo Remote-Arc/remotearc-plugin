@@ -11,7 +11,7 @@ Let your agent work on **your own computers**: the Mac on your desk, the Windows
 
 ## Set up
 
-1. Add this plugin and sign in to RemoteArc when asked. A free account is enough to start.
+1. Add this plugin and sign in to RemoteArc when asked. A free account is enough to start. With the Antigravity CLI: `agy plugin install https://github.com/Remote-Arc/remotearc-plugin`, then type `/plugin` in `agy`, open RemoteArc and choose **Sign in**.
 2. On each computer you want to reach, install RemoteArc: https://remotearc.app/downloads
 3. Choose what AI may do on that computer. A new computer starts as **read only**.
 
@@ -24,6 +24,9 @@ The `setup` skill walks you through it.
 | **MCP server**                   | `https://mcp.remotearc.app/mcp`, hosted by RemoteArc, sign-in with OAuth. Files, commands and background processes, copying between computers, a browser, the screen, routines, undo |
 | **Skill `setup`**                | Adds a computer, or finds out why one is missing                                                                                                                                     |
 | **Skill `work-on-my-computers`** | How to work on another computer carefully                                                                                                                                            |
+| **Skill `use-a-browser`**        | Works on a website: a browser of its own for the task, or the person's own Chrome tabs when they ask for that                                                                        |
+| **Skill `use-the-screen`**       | Uses the mouse and keyboard for desktop apps that have no command or web page                                                                                                        |
+| **Skill `run-on-a-schedule`**    | Runs a job later or again and again, with this app closed                                                                                                                            |
 
 No hooks, no rules that are always on, no scripts and no binaries.
 
