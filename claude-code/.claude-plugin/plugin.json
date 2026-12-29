@@ -1,0 +1,12 @@
+{
+  "name": "remotearc",
+  "version": "0.1.0",
+  "description": "Follow your Claude Code cloud sessions in RemoteArc Agents and answer them from your phone.",
+  "author": {
+    "name": "RemoteArc",
+    "email": "support@remotearc.app"
+  },
+  "homepage": "https://remotearc.app/connect-ai",
+  "repository": "https://github.com/Remote-Arc/remotearc-plugin",
+  "license": "MIT"
+}

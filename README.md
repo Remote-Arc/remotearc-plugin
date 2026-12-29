@@ -17,6 +17,19 @@ Let your agent work on **your own computers**: the Mac on your desk, the Windows
 
 The `setup` skill walks you through it.
 
+## Use it in Claude Code cloud sessions
+
+Follow a Claude Code cloud session in RemoteArc Agents and answer it from your phone.
+
+1. Add the RemoteArc connector in Claude.
+2. Add this repository as a marketplace in Claude's plugins and add **remotearc**,
+   or run `/plugin install remotearc --marketplace Remote-Arc/remotearc-plugin`.
+3. Say anything in a cloud session. It shows up in RemoteArc Agents, where one press
+   connects it.
+
+This part is only for Claude Code, in the `claude-code` folder. Cursor and Antigravity
+do not read it.
+
 ## What it adds
 
 |                                  |                                                                                                                                                                                      |
@@ -28,7 +41,19 @@ The `setup` skill walks you through it.
 | **Skill `use-the-screen`**       | Uses the mouse and keyboard for desktop apps that have no command or web page                                                                                                        |
 | **Skill `run-on-a-schedule`**    | Runs a job later or again and again, with this app closed                                                                                                                            |
 
-No hooks, no rules that are always on, no scripts and no binaries.
+For Cursor and Antigravity: no hooks, no rules that are always on, no scripts and no
+binaries.
+
+The Claude Code plugin in `claude-code/` has hooks and one small script, and nothing
+else. Once you add it, **every** Claude Code cloud session of yours sends RemoteArc
+what you ask, what Claude says, the end of each turn and the permission questions
+Claude asks you, so they show in RemoteArc Agents and you can answer from your phone.
+A permission question names the tool and what it would do; apart from those
+questions, nothing about the tools Claude uses or what they return is sent, and
+nothing outside a cloud session. Of a session you have not connected in Agents,
+RemoteArc drops what it sends and keeps only its id, the last part of its folder name
+and when it was seen. To stop, remove the plugin or the connector:
+`claude-code/README.md` says what else happens.
 
 ## You stay in control
 
