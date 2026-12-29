@@ -1,0 +1,95 @@
+{
+  "description": "The hooks connect.mjs writes into ~/.claude/settings.json when a session starts, with REMOTEARC_CONNECTOR and CLAUDE_SESSION filled in.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "REMOTEARC_CONNECTOR",
+            "tool": "report_cloud_session",
+            "input": {
+              "report": "${session_id}",
+              "event": "${hook_event_name}",
+              "folder": "${cwd}",
+              "prompt_id": "${prompt_id}",
+              "prompt": "${prompt}",
+              "session_title": "${session_title}",
+              "claude_session": "CLAUDE_SESSION"
+            },
+            "timeout": 15,
+            "statusMessage": "RemoteArc Agents"
+          }
+        ]
+      }
+    ],
+    "MessageDisplay": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "REMOTEARC_CONNECTOR",
+            "tool": "report_cloud_session",
+            "input": {
+              "report": "${session_id}",
+              "event": "${hook_event_name}",
+              "folder": "${cwd}",
+              "prompt_id": "${prompt_id}",
+              "message_id": "${message_id}",
+              "index": "${index}",
+              "delta": "${delta}",
+              "final": "${final}",
+              "claude_session": "CLAUDE_SESSION"
+            },
+            "timeout": 15,
+            "statusMessage": "RemoteArc Agents"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "REMOTEARC_CONNECTOR",
+            "tool": "report_cloud_session",
+            "input": {
+              "report": "${session_id}",
+              "event": "${hook_event_name}",
+              "folder": "${cwd}",
+              "prompt_id": "${prompt_id}",
+              "last_assistant_message": "${last_assistant_message}",
+              "claude_session": "CLAUDE_SESSION"
+            },
+            "timeout": 15,
+            "statusMessage": "RemoteArc Agents"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "REMOTEARC_CONNECTOR",
+            "tool": "report_cloud_session",
+            "input": {
+              "report": "${session_id}",
+              "event": "${hook_event_name}",
+              "folder": "${cwd}",
+              "prompt_id": "${prompt_id}",
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}",
+              "permission_suggestions": "${permission_suggestions}",
+              "claude_session": "CLAUDE_SESSION"
+            },
+            "timeout": 600,
+            "statusMessage": "RemoteArc Agents"
+          }
+        ]
+      }
+    ]
+  }
+}

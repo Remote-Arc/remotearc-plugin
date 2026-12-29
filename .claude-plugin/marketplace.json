@@ -1,0 +1,14 @@
+{
+  "name": "remotearc",
+  "description": "RemoteArc's plugins for Claude Code.",
+  "owner": {
+    "name": "RemoteArc"
+  },
+  "plugins": [
+    {
+      "name": "remotearc",
+      "source": "./claude-code",
+      "description": "Follow your Claude Code cloud sessions in RemoteArc Agents and answer them from your phone."
+    }
+  ]
+}
